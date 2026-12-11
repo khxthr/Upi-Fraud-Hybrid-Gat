@@ -1,0 +1,8 @@
+[
+ {
+  "id": "timing_true_s0",
+  "seed": 0,
+  "graph": "true",
+  "device": "cpu"
+ }
+]

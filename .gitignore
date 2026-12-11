@@ -42,7 +42,7 @@ models/**/*.joblib
 models/**/*.pkl
 
 # Training outputs, plots, and logs
-results/
+/results/
 logs/*
 !logs/.gitkeep
 *.log

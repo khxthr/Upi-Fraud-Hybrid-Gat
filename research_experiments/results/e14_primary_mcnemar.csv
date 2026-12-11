@@ -1,0 +1,66 @@
+a,b,seed,hybrid_only_correct,other_only_correct,p_exact
+A1 Hybrid GAT,Logistic Regression,42,10,1,0.01171875
+A1 Hybrid GAT,Logistic Regression,123,10,1,0.01171875
+A1 Hybrid GAT,Logistic Regression,456,10,2,0.03857421875
+A1 Hybrid GAT,Logistic Regression,789,10,0,0.001953125
+A1 Hybrid GAT,Logistic Regression,2026,10,1,0.01171875
+A1 Hybrid GAT,Random Forest,42,9,1,0.021484375
+A1 Hybrid GAT,Random Forest,123,9,1,0.021484375
+A1 Hybrid GAT,Random Forest,456,10,2,0.03857421875
+A1 Hybrid GAT,Random Forest,789,12,0,0.00048828125
+A1 Hybrid GAT,Random Forest,2026,5,0,0.0625
+A1 Hybrid GAT,XGBoost,42,7,1,0.0703125
+A1 Hybrid GAT,XGBoost,123,11,1,0.00634765625
+A1 Hybrid GAT,XGBoost,456,7,2,0.1796875
+A1 Hybrid GAT,XGBoost,789,11,0,0.0009765625
+A1 Hybrid GAT,XGBoost,2026,6,0,0.03125
+A1 Hybrid GAT,LightGBM,42,8,1,0.0390625
+A1 Hybrid GAT,LightGBM,123,8,1,0.0390625
+A1 Hybrid GAT,LightGBM,456,8,2,0.109375
+A1 Hybrid GAT,LightGBM,789,8,0,0.0078125
+A1 Hybrid GAT,LightGBM,2026,7,0,0.015625
+A1 Hybrid GAT,MLP,42,10,1,0.01171875
+A1 Hybrid GAT,MLP,123,10,1,0.01171875
+A1 Hybrid GAT,MLP,456,14,2,0.004180908203125
+A1 Hybrid GAT,MLP,789,13,0,0.000244140625
+A1 Hybrid GAT,MLP,2026,9,0,0.00390625
+A1 Hybrid GAT,A3:a1_tabular_only,42,6,0,0.03125
+A1 Hybrid GAT,A3:a1_tabular_only,123,8,1,0.0390625
+A1 Hybrid GAT,A3:a1_tabular_only,456,9,1,0.021484375
+A1 Hybrid GAT,A3:a1_tabular_only,789,8,0,0.0078125
+A1 Hybrid GAT,A3:a1_tabular_only,2026,7,0,0.015625
+A1 Hybrid GAT,A3:a2_tabular_plus_dynamic,42,4,1,0.375
+A1 Hybrid GAT,A3:a2_tabular_plus_dynamic,123,5,1,0.21875
+A1 Hybrid GAT,A3:a2_tabular_plus_dynamic,456,6,2,0.2890625
+A1 Hybrid GAT,A3:a2_tabular_plus_dynamic,789,5,0,0.0625
+A1 Hybrid GAT,A3:a2_tabular_plus_dynamic,2026,2,0,0.5
+A1 Hybrid GAT,A3:a3_tabular_plus_static_graph,42,0,1,1.0
+A1 Hybrid GAT,A3:a3_tabular_plus_static_graph,123,1,1,1.0
+A1 Hybrid GAT,A3:a3_tabular_plus_static_graph,456,0,1,1.0
+A1 Hybrid GAT,A3:a3_tabular_plus_static_graph,789,1,0,1.0
+A1 Hybrid GAT,A3:a3_tabular_plus_static_graph,2026,3,1,0.625
+A1 Hybrid GAT,A3:a4_tabular_static_plus_dynamic,42,0,0,1.0
+A1 Hybrid GAT,A3:a4_tabular_static_plus_dynamic,123,1,1,1.0
+A1 Hybrid GAT,A3:a4_tabular_static_plus_dynamic,456,0,1,1.0
+A1 Hybrid GAT,A3:a4_tabular_static_plus_dynamic,789,1,0,1.0
+A1 Hybrid GAT,A3:a4_tabular_static_plus_dynamic,2026,0,0,1.0
+A1 Hybrid GAT,A3:a5_full_hybrid_gat,42,0,0,1.0
+A1 Hybrid GAT,A3:a5_full_hybrid_gat,123,1,1,1.0
+A1 Hybrid GAT,A3:a5_full_hybrid_gat,456,0,1,1.0
+A1 Hybrid GAT,A3:a5_full_hybrid_gat,789,1,0,1.0
+A1 Hybrid GAT,A3:a5_full_hybrid_gat,2026,0,0,1.0
+A1 Hybrid GAT,A3:a6_graph_only,42,4,1,0.375
+A1 Hybrid GAT,A3:a6_graph_only,123,0,1,1.0
+A1 Hybrid GAT,A3:a6_graph_only,456,4,2,0.6875
+A1 Hybrid GAT,A3:a6_graph_only,789,3,0,0.25
+A1 Hybrid GAT,A3:a6_graph_only,2026,1,1,1.0
+A1 Hybrid GAT,A3:a7_degree_preserving_shuffled_graph,42,1,0,1.0
+A1 Hybrid GAT,A3:a7_degree_preserving_shuffled_graph,123,1,1,1.0
+A1 Hybrid GAT,A3:a7_degree_preserving_shuffled_graph,456,1,0,1.0
+A1 Hybrid GAT,A3:a7_degree_preserving_shuffled_graph,789,2,0,0.5
+A1 Hybrid GAT,A3:a7_degree_preserving_shuffled_graph,2026,0,1,1.0
+A1 Hybrid GAT,A3:a8_randomized_edge_control,42,1,0,1.0
+A1 Hybrid GAT,A3:a8_randomized_edge_control,123,1,1,1.0
+A1 Hybrid GAT,A3:a8_randomized_edge_control,456,0,1,1.0
+A1 Hybrid GAT,A3:a8_randomized_edge_control,789,1,0,1.0
+A1 Hybrid GAT,A3:a8_randomized_edge_control,2026,0,0,1.0

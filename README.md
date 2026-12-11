@@ -47,6 +47,7 @@ A Graph AI-based fraud detection framework for Unified Payments Interface (UPI) 
 │   └── static/                     # Web UI (index.html, app.js, style.css)
 ├── scripts/
 │   └── run_demo.py                 # Unified launcher for web UI, CLI REPL, and preset scenarios
+├── research_experiments/           # Supplementary paper experiment scripts, specs, and CSV summaries
 ├── src/
 │   ├── __init__.py
 │   ├── config/                     # Path and project settings
@@ -155,6 +156,10 @@ Run the full test suite (independent unit tests execute immediately; checkpoint/
 ```bash
 pytest tests/ -v
 ```
+
+## Supplementary Research Experiments (`research_experiments/`)
+
+The `research_experiments/` directory contains supplementary experiment scripts, run-spec JSON files (`specs/`), and summary CSV tables (`results/`). These scripts are kept separate from the core `src/` application and require external datasets, saved checkpoints, local path adjustments, and optional dependencies (`scipy`, `lightgbm` documented in [`research_experiments/README.md`](research_experiments/README.md)); they are not immediately executable out of the box.
 
 ## Contributors
 

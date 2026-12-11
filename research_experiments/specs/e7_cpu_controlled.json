@@ -1,0 +1,147 @@
+[
+ {
+  "id": "e7_ref_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_repeat_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_thr1_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 1
+ },
+ {
+  "id": "e7_fp64_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2,
+  "dtype": "float64"
+ },
+ {
+  "id": "e7_ref_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_repeat_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_thr1_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 1
+ },
+ {
+  "id": "e7_fp64_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2,
+  "dtype": "float64"
+ },
+ {
+  "id": "e7_ref_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_repeat_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_thr1_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 1
+ },
+ {
+  "id": "e7_fp64_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2,
+  "dtype": "float64"
+ },
+ {
+  "id": "e7_ref_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_repeat_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_thr1_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 1
+ },
+ {
+  "id": "e7_fp64_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2,
+  "dtype": "float64"
+ },
+ {
+  "id": "e7_ref_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_repeat_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2
+ },
+ {
+  "id": "e7_thr1_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 1
+ },
+ {
+  "id": "e7_fp64_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "cpu",
+  "threads": 2,
+  "dtype": "float64"
+ }
+]

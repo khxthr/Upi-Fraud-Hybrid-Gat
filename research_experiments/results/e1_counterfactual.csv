@@ -1,0 +1,5 @@
+config,comparison,factual_mean,counterfactual_mean,mean_diff,per_seed
+full,fraud recall: factual vs shortcut resampled from genuine,0.9984591679506932,0.9959938366718027,-0.0024653312788905034,-0.0015;0.0000;-0.0015;-0.0031;-0.0062
+full,genuine FPR: factual vs shortcut set to 0,6.04047115675e-05,0.000120809423135,6.04047115675e-05,0.0000;0.0000;0.0003;0.0000;0.0000
+shuffled_raa_train,fraud recall: factual vs shortcut resampled from genuine,0.9975346687211093,0.9975346687211093,0.0,0.0000;0.0000;0.0000;0.0000;0.0000
+shuffled_raa_train,genuine FPR: factual vs shortcut set to 0,6.04047115675e-05,6.04047115675e-05,0.0,0.0000;0.0000;0.0000;0.0000;0.0000

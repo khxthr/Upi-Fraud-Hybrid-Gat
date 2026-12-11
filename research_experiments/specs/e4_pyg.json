@@ -1,0 +1,142 @@
+[
+ {
+  "id": "e4_rgcn_true_s42",
+  "seed": 42,
+  "graph": "true",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_true_s123",
+  "seed": 123,
+  "graph": "true",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_true_s456",
+  "seed": 456,
+  "graph": "true",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_true_s789",
+  "seed": 789,
+  "graph": "true",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_true_s999",
+  "seed": 999,
+  "graph": "true",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_shuffled_s42",
+  "seed": 42,
+  "graph": "shuffled",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_shuffled_s123",
+  "seed": 123,
+  "graph": "shuffled",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_shuffled_s456",
+  "seed": 456,
+  "graph": "shuffled",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_shuffled_s789",
+  "seed": 789,
+  "graph": "shuffled",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_rgcn_shuffled_s999",
+  "seed": 999,
+  "graph": "shuffled",
+  "arch": "rgcn",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_true_s42",
+  "seed": 42,
+  "graph": "true",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_true_s123",
+  "seed": 123,
+  "graph": "true",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_true_s456",
+  "seed": 456,
+  "graph": "true",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_true_s789",
+  "seed": 789,
+  "graph": "true",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_true_s999",
+  "seed": 999,
+  "graph": "true",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_shuffled_s42",
+  "seed": 42,
+  "graph": "shuffled",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_shuffled_s123",
+  "seed": 123,
+  "graph": "shuffled",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_shuffled_s456",
+  "seed": 456,
+  "graph": "shuffled",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_shuffled_s789",
+  "seed": 789,
+  "graph": "shuffled",
+  "arch": "hgt",
+  "device": "cpu"
+ },
+ {
+  "id": "e4_hgt_shuffled_s999",
+  "seed": 999,
+  "graph": "shuffled",
+  "arch": "hgt",
+  "device": "cpu"
+ }
+]

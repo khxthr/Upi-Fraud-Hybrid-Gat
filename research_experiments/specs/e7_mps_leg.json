@@ -1,0 +1,62 @@
+[
+ {
+  "id": "e7_mps_ref_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_repeat_s42",
+  "seed": 42,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_ref_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_repeat_s123",
+  "seed": 123,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_ref_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_repeat_s456",
+  "seed": 456,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_ref_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_repeat_s789",
+  "seed": 789,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_ref_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "mps"
+ },
+ {
+  "id": "e7_mps_repeat_s999",
+  "seed": 999,
+  "graph": "true",
+  "device": "mps"
+ }
+]
