@@ -1,5 +1,7 @@
 # UPI Fraud Hybrid GAT
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A Graph AI-based fraud detection framework for Unified Payments Interface (UPI) transactions. It combines a Heterogeneous Graph Attention Network (Hybrid GAT) over entity relationships (`USER`, `MERCHANT`, `DEVICE`, `LOCATION`) with leakage-safe behavioral and dynamic graph features, probability calibration, a multi-dimensional Risk Engine, explainability reporting, and an interactive web/CLI interface.
 
 ## Main Features
@@ -153,3 +155,7 @@ Run the full test suite (independent unit tests execute immediately; checkpoint/
 ```bash
 pytest tests/ -v
 ```
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
