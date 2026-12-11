@@ -2,6 +2,10 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+> **Data notice.** All datasets used in this project are synthetic. They are not real UPI or NPCI transactions. This repository is a research prototype and has not been validated for production use. The primary dataset is a Kaggle-hosted synthetic table whose own licence has not been verified; it is not redistributed under this repository's MIT licence.
+>
+> Scripts and small result files for the accompanying paper are in `research_experiments/`.
+
 A Graph AI-based fraud detection framework for Unified Payments Interface (UPI) transactions. It combines a Heterogeneous Graph Attention Network (Hybrid GAT) over entity relationships (`USER`, `MERCHANT`, `DEVICE`, `LOCATION`) with leakage-safe behavioral and dynamic graph features, probability calibration, a multi-dimensional Risk Engine, explainability reporting, and an interactive web/CLI interface.
 
 ## Main Features
