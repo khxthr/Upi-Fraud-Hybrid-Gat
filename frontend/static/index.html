@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UPI Fraud Detection Intelligence Platform: Real-Time Graph AI, Hybrid GAT, Causal Dynamic Graph Features, and Multi-Factor Risk Engine.">
+  <title>UPI Fraud Shield — AI-Powered Payment Fraud Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">UPI Fraud Shield</span>
+          <span class="brand-badge">Graph AI v1.0</span>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="nav-tabs" role="tablist" aria-label="Main Navigation">
+        <button type="button" class="nav-tab active" data-tab="dashboard" role="tab" aria-selected="true" id="tabDashboard">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="analyze" role="tab" aria-selected="false" id="tabAnalyze">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M3 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm0 4a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z" clip-rule="evenodd"/></svg>
+          <span>Analyze Transaction</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="history" role="tab" aria-selected="false" id="tabHistory">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg>
+          <span>Transaction History</span>
+          <span class="tab-counter" id="historyCounter">0</span>
+        </button>
+        <button type="button" class="nav-tab" data-tab="about" role="tab" aria-selected="false" id="tabAbout">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/></svg>
+          <span>Model & Architecture</span>
+        </button>
+      </nav>
+
+      <!-- Status Indicator -->
+      <div class="nav-status">
+        <span class="status-indicator" title="Model Status: Operational">
+          <span class="status-dot"></span>
+          <span class="status-text">Hybrid GAT Active</span>
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="app-body">
+    <div class="content-container">
+
+      <!-- ==================================================================== -->
+      <!-- TAB 1: DASHBOARD VIEW -->
+      <!-- ==================================================================== -->
+      <section id="viewDashboard" class="view-section active" role="tabpanel" aria-labelledby="tabDashboard">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Real-Time Payment Fraud Intelligence</h1>
+            <p class="page-subtitle">Production-grade risk scoring integrating 43 frozen tabular features, 17 dynamic graph features, and GAT message passing.</p>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-primary" id="btnGoToAnalyze">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor"><path fill-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" clip-rule="evenodd"/></svg>
+              <span>Analyze New Payment</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Metric KPI Cards Grid -->
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-icon-wrap icon-blue">
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4z"/><path fill-rule="evenodd" d="M18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z" clip-rule="evenodd"/></svg>
+            </div>
+            <div class="kpi-content">
+              <span class="kpi-label">Benchmark Dataset Volume</span>
+              <div class="kpi-value-row">
+                <span class="kpi-value" id="kpiTotalTxns">26,393</span>
+                <span class="kpi-subtext">Reference Dataset</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon-wrap icon-red">
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/></svg>
+            </div>
+            <div class="kpi-content">
+              <span class="kpi-label">Benchmark Fraud Instances</span>
+              <div class="kpi-value-row">
+                <span class="kpi-value text-red" id="kpiFraudBlocked">4,545</span>
+                <span class="kpi-tag tag-red">17.2% Ground Truth</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon-wrap icon-green">
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            </div>
+            <div class="kpi-content">
+              <span class="kpi-label">Benchmark Legitimate Volume</span>
+              <div class="kpi-value-row">
+                <span class="kpi-value text-green" id="kpiLegitAllowed">21,848</span>
+                <span class="kpi-tag tag-green">82.8% Genuine</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon-wrap icon-purple">
+              <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd"/></svg>
+            </div>
+            <div class="kpi-content">
+              <span class="kpi-label">Project Target vs Measured</span>
+              <div class="kpi-value-row">
+                <span class="kpi-value text-purple" id="kpiLatency">&lt; 50 ms</span>
+                <span class="kpi-tag tag-purple">Project Target</span>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+
+        <!-- Dashboard Analytics Grid (2 Columns) -->
+        <div class="two-col-grid mt-6">
+          <!-- Policy & Decision Distribution Card -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Risk Decision Policy Tiers</h2>
+                <p class="card-subtitle">Automated operational settlement decisions based on calibrated composite risk scores.</p>
+              </div>
+            </div>
+            <div class="card-body">
+              <div class="tier-list">
+                <div class="tier-item">
+                  <div class="tier-header">
+                    <span class="badge badge-allow">ALLOW (Low Risk)</span>
+                    <span class="tier-range">Score 0 – 39</span>
+                    <span class="tier-pct">82.8% of volume</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-bar bar-green" style="width: 82.8%;"></div>
+                  </div>
+                  <p class="tier-desc">Immediate settlement authorized. Routine low-velocity payment with established counterparties.</p>
+                </div>
+
+                <div class="tier-item">
+                  <div class="tier-header">
+                    <span class="badge badge-mfa">MFA REQUIRED (Moderate Risk)</span>
+                    <span class="tier-range">Score 40 – 69</span>
+                    <span class="tier-pct">4.2% of volume</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-bar bar-amber" style="width: 4.2%;"></div>
+                  </div>
+                  <p class="tier-desc">Step-up biometric or OTP challenge required. Triggered by unusual velocity or device switches.</p>
+                </div>
+
+                <div class="tier-item">
+                  <div class="tier-header">
+                    <span class="badge badge-block">BLOCK OR FLAG (High Risk)</span>
+                    <span class="tier-range">Score 70 – 100</span>
+                    <span class="tier-pct">13.0% of volume</span>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-bar bar-red" style="width: 13.0%;"></div>
+                  </div>
+                  <p class="tier-desc">Immediate payment block and automated fraud report. Activated on account takeovers and collect scams.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Model & System Architecture Status -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Deployment Architecture Status</h2>
+                <p class="card-subtitle">Validated configuration running in active inference server.</p>
+              </div>
+              <span class="status-pill-subtle">Active Pipeline</span>
+            </div>
+            <div class="card-body">
+              <div class="info-table">
+                <div class="info-row">
+                  <span class="info-key">Active Checkpoint</span>
+                  <span class="info-val font-mono">hybrid_gat_frozen_43_bundle.pt</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Feature Set</span>
+                  <span class="info-val">43 Tabular (Frozen Manifest) + 17 Dynamic Graph</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Target Leakage</span>
+                  <span class="info-val text-green font-medium">Zero Leakage (handle_unverified eliminated)</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Fusion Classifier Dim</span>
+                  <span class="info-val font-mono">124 (64 Emb + 43 Tab + 17 Dyn)</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Probability Calibrator</span>
+                  <span class="info-val">Platt Scaling (Logistic Sigmoid)</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Risk Component Weights</span>
+                  <span class="info-val">Model: 50% | Txn: 15% | Beh: 15% | Graph: 15% | Dev: 5%</span>
+                </div>
+                <div class="info-row">
+                  <span class="info-key">Entity Graph Topology</span>
+                  <span class="info-val">Heterogeneous Multi-Relational (User, Merchant, Device, Location)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Verified Scenarios Launchpad -->
+        <div class="card mt-6">
+          <div class="card-header">
+            <div>
+              <h2 class="card-title">Pre-Configured Evaluation Scenarios</h2>
+              <p class="card-subtitle">Select any verified test scenario to evaluate live decision boundaries.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="scenario-grid" id="dashboardScenarioGrid">
+              <!-- Dynamically populated via JS -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================== -->
+      <!-- TAB 2: ANALYZE TRANSACTION VIEW -->
+      <!-- ==================================================================== -->
+      <section id="viewAnalyze" class="view-section" role="tabpanel" aria-labelledby="tabAnalyze">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Analyze UPI Transaction</h1>
+            <p class="page-subtitle">Submit synthetic payment parameters to execute full-pipeline GAT inference and multi-factor risk scoring.</p>
+          </div>
+        </div>
+
+        <!-- Quick Scenario Selector Bar -->
+        <div class="scenario-bar card mb-6">
+          <span class="scenario-bar-label">Quick Presets:</span>
+          <div class="scenario-pills" id="analyzeScenarioPills">
+            <!-- Injected via JavaScript -->
+          </div>
+        </div>
+
+        <!-- Main Form & Result 2-Column Grid -->
+        <div class="analyze-grid">
+          <!-- Left Column: Input Form -->
+          <div class="card form-container-card">
+            <div class="card-header border-b">
+              <div>
+                <h2 class="card-title">Transaction Parameters</h2>
+                <p class="card-subtitle">Configure payment attributes and telemetry signals.</p>
+              </div>
+            </div>
+
+            <form id="transactionForm" novalidate class="card-body form-body">
+              <!-- Group 1: Transaction Basics -->
+              <div class="form-section">
+                <h3 class="form-section-title">1. Payment Details</h3>
+                <div class="form-row">
+                  <div class="form-field flex-1">
+                    <label for="txnAmount" class="field-label">Amount (INR ₹) <span class="text-red">*</span></label>
+                    <div class="input-prefix-wrapper">
+                      <span class="input-prefix">₹</span>
+                      <input type="number" id="txnAmount" name="amount" min="1" max="1000000" step="0.01" value="450.00" class="input-text with-prefix" required>
+                    </div>
+                  </div>
+
+                  <div class="form-field flex-1">
+                    <label for="txnType" class="field-label">Transaction Type</label>
+                    <select id="txnType" name="transaction_type" class="input-select">
+                      <option value="P2M">P2M (Person-to-Merchant QR/POS)</option>
+                      <option value="P2P">P2P (Person-to-Person Direct)</option>
+                      <option value="COLLECT">COLLECT Request (Pull Payment)</option>
+                      <option value="BILL_PAY">Bill Payment / Utility</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Group 2: Entity Identifiers -->
+              <div class="form-section">
+                <h3 class="form-section-title">2. Counterparty Entities</h3>
+                <div class="form-row">
+                  <div class="form-field flex-1">
+                    <label for="userId" class="field-label">Sender User ID <span class="text-red">*</span></label>
+                    <input type="text" id="userId" name="user_id" value="owilliams" class="input-text font-mono" required>
+                  </div>
+                  <div class="form-field flex-1">
+                    <label for="merchantId" class="field-label">Recipient / Merchant ID <span class="text-red">*</span></label>
+                    <input type="text" id="merchantId" name="merchant_id" value="da2aec1a-42d5-4b13-bbe7-3a5ce249005b" class="input-text font-mono" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-field flex-1">
+                    <label for="deviceId" class="field-label">Device ID</label>
+                    <input type="text" id="deviceId" name="device_id" value="3bc5984c-bcea-42fb-a66f-0a32e62fd5a1" class="input-text font-mono">
+                  </div>
+                  <div class="form-field flex-1">
+                    <label for="location" class="field-label">Location / IP Coordinates</label>
+                    <input type="text" id="location" name="location" value="(88.037337, 148.967632)" class="input-text">
+                  </div>
+                </div>
+
+                <!-- Cold Start Simulation Toggle -->
+                <div class="cold-start-box">
+                  <label class="switch-control" for="unseenMerchantToggle">
+                    <input type="checkbox" id="unseenMerchantToggle" name="is_unseen_merchant">
+                    <span class="switch-slider"></span>
+                    <span class="switch-label">
+                      <strong>Simulate Unseen Merchant (Graph Cold-Start)</strong>
+                      <span class="switch-hint">Merchant is absent from knowledge graph history (0 prior edges). Activates calibrated cold-start zero default vector.</span>
+                    </span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Group 3: Behavioral Telemetry -->
+              <div class="form-section">
+                <h3 class="form-section-title">3. Behavioral Telemetry & Velocity</h3>
+                <div class="form-row">
+                  <div class="form-field flex-1">
+                    <label for="velocity1h" class="field-label">Velocity (1 Hour)</label>
+                    <input type="number" id="velocity1h" name="user_txn_velocity_1h" min="0" max="100" value="1" class="input-text">
+                  </div>
+                  <div class="form-field flex-1">
+                    <label for="velocity24h" class="field-label">Velocity (24 Hours)</label>
+                    <input type="number" id="velocity24h" name="user_txn_velocity_24h" min="0" max="500" value="2" class="input-text">
+                  </div>
+                  <div class="form-field flex-1">
+                    <label for="timeSinceLast" class="field-label">Time Since Last (sec)</label>
+                    <input type="number" id="timeSinceLast" name="time_since_last_user_txn_sec" min="0" max="864000" value="14400" class="input-text">
+                  </div>
+                </div>
+
+                <!-- Risk Signal Chips -->
+                <div class="chip-grid mt-3">
+                  <label class="chip-item">
+                    <input type="checkbox" id="rapidTxnFlag" name="rapid_transaction_flag">
+                    <span>Rapid Burst (&lt;60s)</span>
+                  </label>
+                  <label class="chip-item">
+                    <input type="checkbox" id="oddHoursFlag" name="odd_hours_flag">
+                    <span>Odd Hours (01:00–05:00)</span>
+                  </label>
+                  <label class="chip-item">
+                    <input type="checkbox" id="deviceSwitchFlag" name="device_switch_flag">
+                    <span>New / Switched Device</span>
+                  </label>
+                  <label class="chip-item">
+                    <input type="checkbox" id="simSwapFlag" name="sim_swap_flag">
+                    <span>SIM Swap in 48h</span>
+                  </label>
+                  <label class="chip-item">
+                    <input type="checkbox" id="vpnProxyFlag" name="vpn_proxy_flag">
+                    <span>VPN / Anonymizer</span>
+                  </label>
+                  <label class="chip-item">
+                    <input type="checkbox" id="highRiskMccFlag" name="high_risk_mcc_flag">
+                    <span>High-Risk MCC / Crypto</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Form Submit Actions -->
+              <div class="form-submit-row">
+                <button type="submit" id="submitBtn" class="btn btn-primary btn-large flex-1">
+                  <svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-8.707l-3-3a1 1 0 00-1.414 1.414L10.586 9H7a1 1 0 100 2h3.586l-1.293 1.293a1 1 0 101.414 1.414l3-3a1 1 0 000-1.414z" clip-rule="evenodd"/></svg>
+                  <span id="submitBtnText">Analyze Transaction</span>
+                </button>
+                <button type="button" id="resetBtn" class="btn btn-secondary">Reset</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column: Evaluation Results -->
+          <div class="results-column">
+            <!-- Primary Decision Banner -->
+            <div class="card result-card">
+              <div class="result-header">
+                <div>
+                  <span class="sub-heading">OPERATIONAL DECISION</span>
+                  <div class="decision-badge-large" id="decisionPillLarge">ALLOW</div>
+                </div>
+                <div class="text-right">
+                  <span class="sub-heading">CALIBRATED PROBABILITY</span>
+                  <div class="fraud-prob-display" id="fraudProbDisplay">0.02%</div>
+                  <span class="latency-pill" id="latencyPill">18.2ms model</span>
+                </div>
+              </div>
+
+              <!-- SVG Semi-Circular Risk Gauge -->
+              <div class="gauge-section">
+                <div class="gauge-wrapper">
+                  <svg viewBox="0 0 200 110" class="fintech-gauge" id="gaugeSvg" aria-hidden="true">
+                    <!-- Gauge Background Arc -->
+                    <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+                    <!-- Low Risk Zone (0-39) Green -->
+                    <path d="M 20 100 A 80 80 0 0 1 73.6 34.6" fill="none" stroke="#16A34A" stroke-width="14"/>
+                    <!-- Medium Risk Zone (40-69) Amber -->
+                    <path d="M 73.6 34.6 A 80 80 0 0 1 144.3 46.2" fill="none" stroke="#D97706" stroke-width="14"/>
+                    <!-- High Risk Zone (70-100) Red -->
+                    <path d="M 144.3 46.2 A 80 80 0 0 1 180 100" fill="none" stroke="#DC2626" stroke-width="14" stroke-linecap="round"/>
+                    <!-- Needle -->
+                    <line id="gaugeNeedle" x1="100" y1="100" x2="100" y2="30" stroke="#1E293B" stroke-width="3.5" stroke-linecap="round"/>
+                    <circle cx="100" cy="100" r="7" fill="#1E293B"/>
+                  </svg>
+                  <div class="gauge-score-box">
+                    <span class="gauge-num" id="gaugeScoreNum">5.06</span>
+                    <span class="gauge-max">/ 100</span>
+                  </div>
+                </div>
+
+                <div class="gauge-legend">
+                  <span class="legend-item"><span class="legend-dot dot-green"></span> Low (&le;39)</span>
+                  <span class="legend-item"><span class="legend-dot dot-amber"></span> Medium (40–69)</span>
+                  <span class="legend-item"><span class="legend-dot dot-red"></span> High (&ge;70)</span>
+                </div>
+              </div>
+
+              <!-- Cold-Start Alert Box (Visible only when cold-start triggered) -->
+              <div class="notice-box cold-start-notice" id="coldStartBox" style="display: none;">
+                <div class="notice-icon">ℹ️</div>
+                <div class="notice-content">
+                  <strong>Unseen Merchant Detected (Knowledge Graph Cold-Start)</strong>
+                  <p id="coldStartMsg">Merchant entity has 0 prior transactions. Causal zero-vector dynamic fallback embedding applied with validation-fitted Platt calibration.</p>
+                </div>
+              </div>
+
+              <!-- Synchronized 5-Factor Risk Breakdown -->
+              <div class="breakdown-section">
+                <div class="breakdown-header">
+                  <h3 class="breakdown-title">Composite Risk Breakdown</h3>
+                  <span class="breakdown-formula">Sum = Composite Score</span>
+                </div>
+                <div class="component-list" id="componentList">
+                  <!-- Dynamically populated via JS -->
+                </div>
+              </div>
+
+              <!-- Graph Context & Topology Card -->
+              <div class="graph-context-section">
+                <div class="section-sub-header">
+                  <h4>Graph Topological Context</h4>
+                  <span class="badge-subtle" id="graphStateBadge">Historical Graph</span>
+                </div>
+                <div class="graph-metrics-grid">
+                  <div class="metric-mini-box">
+                    <span class="mini-label">User Degree</span>
+                    <span class="mini-val" id="valUserDeg">14</span>
+                  </div>
+                  <div class="metric-mini-box">
+                    <span class="mini-label">Merchant In-Degree</span>
+                    <span class="mini-val" id="valMerchDeg">28</span>
+                  </div>
+                  <div class="metric-mini-box">
+                    <span class="mini-label">Device Shared Users</span>
+                    <span class="mini-val" id="valDeviceUsers">1</span>
+                  </div>
+                  <div class="metric-mini-box">
+                    <span class="mini-label">Recent 30m Burst</span>
+                    <span class="mini-val" id="valBurst">0</span>
+                  </div>
+                </div>
+                <ul class="graph-notes-list" id="graphNotesList">
+                  <li>Merchant is established with historical transactional degree.</li>
+                  <li>Device dedicated to single account (low sharing risk).</li>
+                </ul>
+              </div>
+
+              <!-- Explainability & Attribution Narrative -->
+              <div class="explanation-section">
+                <h4 class="explanation-title">Decision Explanation & Attribution</h4>
+                <p class="explanation-summary" id="explanationSummary">Transaction evaluated by Hybrid GAT model and Multi-Factor Risk Engine. All risk parameters are within normal baseline thresholds.</p>
+
+                <!-- Triggered Rules Box -->
+                <div class="triggered-rules-box" id="triggeredRulesBox" style="display: none;">
+                  <span class="box-tag text-red">Policy Rules Activated:</span>
+                  <ul class="rules-list" id="rulesList"></ul>
+                </div>
+
+                <!-- Top Contributing Risk Factors -->
+                <div class="factors-box" id="factorsBox">
+                  <span class="box-tag">Top Contributing Factors:</span>
+                  <div class="factors-list" id="factorsList"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================== -->
+      <!-- TAB 3: TRANSACTION HISTORY VIEW -->
+      <!-- ==================================================================== -->
+      <section id="viewHistory" class="view-section" role="tabpanel" aria-labelledby="tabHistory">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Transaction History & Audit Log</h1>
+            <p class="page-subtitle">Historical records of evaluated UPI transactions during this session.</p>
+          </div>
+          <div class="header-actions">
+            <button type="button" class="btn btn-secondary" id="btnClearHistory">Clear Log</button>
+          </div>
+        </div>
+
+        <!-- Filter & Search Toolbar -->
+        <div class="table-toolbar card mb-4">
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" class="search-icon"><path fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8zM2 8a6 6 0 1110.89 3.476l4.817 4.817a1 1 0 01-1.414 1.414l-4.816-4.816A6 6 0 012 8z" clip-rule="evenodd"/></svg>
+            <input type="text" id="historySearch" placeholder="Search by Transaction ID, User, or Merchant..." class="input-text table-search">
+          </div>
+
+          <div class="filter-group">
+            <label for="filterDecision" class="filter-label">Filter Decision:</label>
+            <select id="filterDecision" class="input-select select-compact">
+              <option value="ALL">All Decisions</option>
+              <option value="ALLOW">ALLOW</option>
+              <option value="MFA_REQUIRED">MFA REQUIRED</option>
+              <option value="BLOCK_OR_FLAG">BLOCK OR FLAG</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Transactions Table Card -->
+        <div class="card table-card">
+          <div class="table-responsive">
+            <table class="data-table" id="historyTable">
+              <thead>
+                <tr>
+                  <th>Transaction ID</th>
+                  <th>Timestamp</th>
+                  <th>Amount (INR)</th>
+                  <th>Type</th>
+                  <th>Sender &rarr; Recipient</th>
+                  <th>Risk Score</th>
+                  <th>Fraud Prob</th>
+                  <th>Decision</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="historyTableBody">
+                <!-- Dynamically populated via JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="historyEmptyState" style="display: none;">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <h3>No Transactions Evaluated Yet</h3>
+            <p>Analyze a transaction or select a pre-configured scenario to populate the audit log.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================================== -->
+      <!-- TAB 4: MODEL & ARCHITECTURE (ABOUT) -->
+      <!-- ==================================================================== -->
+      <section id="viewAbout" class="view-section" role="tabpanel" aria-labelledby="tabAbout">
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Model Architecture & System Design</h1>
+            <p class="page-subtitle">Scientific framework, feature definitions, and transparent methodology disclosures.</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="card">
+            <div class="card-header border-b">
+              <h2 class="card-title">Heterogeneous Graph Attention Network (Hybrid GAT)</h2>
+            </div>
+            <div class="card-body prose">
+              <p>Our proposed framework models UPI payments as a heterogeneous temporal graph comprising four distinct entity types:</p>
+              <ul>
+                <li><strong>USER</strong>: Sender account entities (d<sub>in</sub> = 5).</li>
+                <li><strong>MERCHANT</strong>: Recipient / VPA entities (d<sub>in</sub> = 3).</li>
+                <li><strong>DEVICE</strong>: Hardware telemetry fingerprints (d<sub>in</sub> = 3).</li>
+                <li><strong>LOCATION</strong>: Geographic IP / coordinate centroids (d<sub>in</sub> = 3).</li>
+              </ul>
+              <p>The network employs 2-layer HeteroGAT convolutions with 4 attention heads (d<sub>h</sub> = 64), dynamically routing attention across multi-relational payment edges (<code>TRANSACTED_WITH</code>, <code>USED_DEVICE</code>, <code>LOCATED_AT</code>). Entity embeddings are pooled via an <code>EntityAggregator</code> (256 &rarr; 64) and concatenated with tabular and dynamic graph features into a 124-dimensional fused representation.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header border-b">
+              <h2 class="card-title">The Two-Level Feature Hierarchy</h2>
+            </div>
+            <div class="card-body prose">
+              <div class="feature-spec-grid">
+                <div class="spec-col">
+                  <h3>43 Frozen Tabular Features</h3>
+                  <p>Strictly observable transaction-level, temporal, and user-profile attributes:</p>
+                  <ul>
+                    <li>Transaction amounts, log amounts, and roundness metrics.</li>
+                    <li>Cyclical hour sin/cos, night transaction indicators.</li>
+                    <li>Historical transaction velocity and interval counters.</li>
+                    <li>Geographic disparity and device switch flags.</li>
+                    <li><strong>Target Leakage Exclusion</strong>: <code>handle_unverified</code> and <code>is_fraud</code> permanently removed.</li>
+                  </ul>
+                </div>
+                <div class="spec-col">
+                  <h3>17 Causal Dynamic Graph Features</h3>
+                  <p>Real-time graph metrics computed strictly prior to current transaction arrival:</p>
+                  <ul>
+                    <li>In/out degrees across User, Merchant, Device, and Location.</li>
+                    <li>Shared hardware counts (devices used by &gt;1 account).</li>
+                    <li>Graph burst velocities (transactions within rolling 30m window).</li>
+                    <li>Pairwise historical transaction counts (User–Merchant, User–Device).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header border-b">
+              <h2 class="card-title">Platt Scaling Probability Calibration</h2>
+            </div>
+            <div class="card-body prose">
+              <p>Raw neural network outputs (logits) often produce uncalibrated probabilities in imbalanced fraud detection settings. We apply post-hoc Platt scaling fitted strictly on held-out chronological validation logits:</p>
+              <div class="formula-box">
+                <div class="math-equation">
+                  <span class="math-func">P</span>(<span class="math-var">fraud</span> | <span class="math-var">z</span>) = 
+                  <span class="math-fraction">
+                    <span class="math-num">1</span>
+                    <span class="math-denom">1 + e<sup>&minus;(a &middot; z + b)</sup></span>
+                  </span>
+                </div>
+                <span class="formula-caption">Calibrated sigmoid mapping over raw model logits: P(fraud | z) = &sigma;(a&middot;z + b)</span>
+              </div>
+              <p>Post-hoc Platt scaling maps raw model logits into calibrated fraud probabilities prior to composite risk scoring.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-header border-b">
+              <h2 class="card-title">Transparent Disclosures & Engineering Scope</h2>
+            </div>
+            <div class="card-body prose">
+              <div class="disclosure-box">
+                <h4>System Notes &amp; Scope</h4>
+                <ol>
+                  <li><strong>Static Adjacency in Live Streaming</strong>: In this interactive demonstration, `SessionNodeRegistry` dynamically tracks entity counters and velocity in real time, but the underlying PyG tensor adjacency is static.</li>
+                  <li><strong>Heuristic Explainability</strong>: Live factor attribution is generated via fast rule scoring. GNNExplainer is an offline forensic tool requiring iterative sub-graph optimization.</li>
+                  <li><strong>Project Target SLA vs Measured Latency</strong>: The &lt; 50 ms latency threshold is an internal engineering project target for real-time payment switches, not an officially promulgated NPCI regulatory SLA. Latency depends on runtime hardware (CPU vs GPU) and active graph context size.</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 UPI Fraud Detection Framework. Graph AI-Based Fraud Detection Framework for UPI Payments.</p>
+      <p class="footer-subtext">Offline evaluation using synthetic transaction vectors. Not connected to live NPCI rails or real banking switches.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

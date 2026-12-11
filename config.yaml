@@ -1,0 +1,77 @@
+# Configuration for UPI Fraud Detection - Hybrid GAT Architecture & Risk Engine
+
+data:
+  raw_path: "data/raw/transactions.csv"
+  clean_path: "data/processed/transactions_clean.csv"
+  features_path: "data/processed/transaction_features.csv"
+  labels_path: "data/processed/labels.csv"
+  nodes_path: "data/graph/nodes.csv"
+  edges_path: "data/graph/edges.csv"
+  graph_pt_path: "data/graph/graph_data.pt"
+
+split:
+  train_ratio: 0.70
+  val_ratio: 0.15
+  test_ratio: 0.15
+  split_type: "chronological"
+
+model:
+  name: "HybridGAT"
+  gat_hidden_dim: 64
+  gat_heads: 4
+  gat_layers: 2
+  entity_agg_dim: 64
+  mlp_hidden_dims: [128, 64]
+  dropout: 0.25
+  leaky_relu_slope: 0.2
+
+training:
+  optimizer: "adam"
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  max_epochs: 100
+  patience: 10
+  num_train_chunks: 5
+  batch_size: 256
+  seed: 42
+  primary_metric: "pr_auc"
+  loss_type: "bce_weighted"  # Options: bce_weighted, focal
+
+outputs:
+  model_dir: "models/gat"
+  model_file: "models/gat/gat_model.pt"
+  metrics_dir: "results/metrics"
+  metrics_file: "results/metrics/gat_metrics.json"
+  history_file: "results/metrics/training_history.csv"
+  plots_dir: "results/plots"
+  confusion_matrix_plot: "results/plots/confusion_matrix.png"
+  roc_curve_plot: "results/plots/roc_curve.png"
+  pr_curve_plot: "results/plots/precision_recall_curve.png"
+
+risk_engine:
+  weights:
+    model_risk: 0.50
+    transaction_risk: 0.15
+    behavioral_risk: 0.15
+    graph_risk: 0.15
+    device_location_risk: 0.05
+  thresholds:
+    low_max: 39.0      # 0 to 39.0 -> LOW (ALLOW)
+    medium_max: 69.0   # 39.01 to 69.0 -> MEDIUM (MFA_REQUIRED)
+    high_min: 70.0     # 69.01 to 100.0 -> HIGH (BLOCK_OR_FLAG)
+  rule_thresholds:
+    high_amount_inr: 50000.0
+    moderate_amount_inr: 20000.0
+    rapid_transaction_seconds: 60.0
+    high_amount_ratio_vs_history: 3.0
+    high_zscore_deviation: 3.0
+    moderate_zscore_deviation: 2.0
+    high_failed_txns: 2
+    high_auth_attempts: 3
+    high_shared_device_users: 3
+    critical_shared_device_users: 5
+    high_recent_graph_activity: 5
+    high_geographic_disparity_km: 100.0
+    critical_geographic_disparity_km: 200.0
+    low_input_consistency_score: 0.3
+    high_input_pause_score: 3.0
