@@ -156,6 +156,11 @@ Run the full test suite (independent unit tests execute immediately; checkpoint/
 pytest tests/ -v
 ```
 
+## Contributors
+
+- **Khathir R V**
+- **S Praveen Kumar**
+
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
